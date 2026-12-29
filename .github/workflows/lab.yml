@@ -28,7 +28,7 @@ jobs:
       - run: node lab.mjs
       - run: node lab.mjs --zh
       - run: node lab.mjs --html > report.html
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: report-${{ matrix.os }}-node${{ matrix.node }}
           path: report.html
