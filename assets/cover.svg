@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 318" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Fail Lab</title>
+  <desc id="desc">Checkout expects 100. UI B with the wrong API A passes. UI B with the intended API B fails with 999.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#33505b"/>
+    </pattern>
+    <path id="arrow" d="M0 0h33m-7-6 7 6-7 6" fill="none" stroke="#8ca7b5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="ui">
+      <rect width="105" height="58" rx="12" fill="#1a3240" stroke="#547689"/>
+      <text x="52.5" y="38" text-anchor="middle" fill="#e0eff6">UI B</text>
+      <use href="#arrow" x="118" y="29"/>
+      <use href="#arrow" x="298" y="29"/>
+    </g>
+  </defs>
+  <rect width="1200" height="318" rx="24" fill="#0c1e29"/>
+  <rect width="1200" height="318" rx="24" fill="url(#dots)" opacity=".48"/>
+  <path d="M577 44v230" stroke="#365564" stroke-width="2"/>
+  <g transform="translate(56 49)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M22 4h32M29 4v21L7 61q-5 10 8 10h46q13 0 8-10L47 25V4" fill="#102430" stroke="#a9f6c9" stroke-width="5"/>
+    <path d="M25 41q10-6 26 0l14 24H11Z" fill="#a9f6c9"/>
+    <path d="m29 52 7 7 13-14" fill="none" stroke="#102430" stroke-width="5"/>
+    <circle cx="65" cy="12" r="4" fill="#ffb581"/><circle cx="77" cy="0" r="2.8" fill="#ffb581"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="700">
+    <text x="53" y="205" font-size="72" letter-spacing="-3" fill="#f1f7f6">Agent Fail Lab</text>
+    <text x="57" y="256" font-size="29" fill="#a9f6c9">All tests passed. <tspan fill="#ffb581">What broke?</tspan></text>
+  </g>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="bold" font-size="24">
+    <text x="625" y="65" fill="#a8c2d1" font-size="19" letter-spacing="1.2">01 / CHECKOUT　 EXPECTED 100</text>
+    <g transform="translate(626 94)">
+      <use href="#ui"/>
+      <rect x="164" width="121" height="58" rx="12" fill="#452e25" stroke="#e09e6d"/>
+      <text x="224" y="38" text-anchor="middle" fill="#ffc194">API A</text>
+      <rect x="344" width="175" height="58" rx="12" fill="#123e36"/>
+      <text x="432" y="38" text-anchor="middle" fill="#a9f6c9">100 PASS</text>
+    </g>
+    <g transform="translate(626 187)">
+      <use href="#ui"/>
+      <rect x="164" width="121" height="58" rx="12" fill="#1a3240" stroke="#547689"/>
+      <text x="224" y="38" text-anchor="middle" fill="#e0eff6">API B</text>
+      <rect x="344" width="175" height="58" rx="12" fill="#46272d"/>
+      <text x="432" y="38" text-anchor="middle" fill="#ffabb2">999 FAIL</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+name: Suggest a case / 提交案例
+description: A check passed while a real defect survived. / 描述一次检查通过却漏掉缺陷的经历。
+title: "[Case] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic examples. Remove private code, logs, paths and credentials.
+        请使用虚构样例，去掉私有代码、日志、路径及凭据。
+  - type: textarea
+    id: claim
+    attributes:
+      label: What looked successful? / 哪个结果看起来成功了？
+      placeholder: The checkout test returned 100 and passed.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Smallest reproduction / 最小复现步骤
+      description: Include expected and observed results. / 请注明预期和实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: control
+    attributes:
+      label: What caught the bug? / 哪个对照实验能发现问题？
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source, if available / 公开来源（可选）

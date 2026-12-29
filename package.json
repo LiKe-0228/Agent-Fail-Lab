@@ -1,0 +1,12 @@
+{
+  "name": "agent-fail-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Three runnable examples of passing checks that miss real bugs.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node lab.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
